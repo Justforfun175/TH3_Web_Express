@@ -1,0 +1,15 @@
+<%- include('layouts/header') %>
+<%- include('layouts/navbar') %>
+<h1><%= title %></h1>
+<% items.forEach(item => { %>
+    <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+        <h3><%= item.name %></h3>
+        <p>Giá: <%= item.price === 0 ? 'Miễn phí' : item.price + ' VNĐ' %></p>
+        <% if(item.hot) { %>
+            <b style="color: red;">🔥 XU HƯỚNG</b>
+        <% } %>
+        <br>
+        <a href="/detail/<%= item.id %>">Xem chi tiết</a>
+    </div>
+<% }) %>
+<%- include('layouts/footer') %>

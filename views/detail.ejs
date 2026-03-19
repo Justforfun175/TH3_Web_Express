@@ -1,0 +1,8 @@
+<%- include('layouts/header') %>
+<%- include('layouts/navbar') %>
+<h1>Chi tiết: <%= item.name %></h1>
+<p>Mô tả: <%= item.desc %></p>
+<p>Giá bán: <%= item.price %> VNĐ</p>
+<p>Trạng thái: <%= item.hot ? 'Đang rất hot' : 'Bình thường' %></p>
+<a href="/list">Quay lại danh sách</a>
+<%- include('layouts/footer') %>
